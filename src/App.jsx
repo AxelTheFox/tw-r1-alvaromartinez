@@ -1,6 +1,7 @@
 import Header from './components/Header'
 import Gallery from './components/Gallery'
 import ProductInfo from './components/ProductInfo'
+import Specs from './components/Specs'
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
           <div className="max-w-2xl">
             <Gallery />
             <ProductInfo />
+            <Specs />
           </div>
         </div>
       </main>
