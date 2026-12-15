@@ -9,15 +9,15 @@ function ProductInfo() {
         <section className="flex flex-col gap-5">
             <div>
                 <span className="bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full">PRODUCTO DESTACADO</span>
-                <h2 className="text-3xl font-bold text-slate-900 mt-4">Pulse Watch Series 10</h2>
+                <h2 className="text-3xl font-bold text-slate-900 mt-4">Pulse Watch Pro</h2>
                 <div className="flex items-center gap-2 mt-3">
                     <span className="text-yellow-400 text-xl">★★★★★</span>
                     <span className="text-sm text-slate-500">4,8/5 · Valoración de clientes</span>
                 </div>
             </div>
-            <p className="text-3xl font-bold text-slate-900">449,00 €</p>
-            <p className="text-slate-600 leading-relaxed">Descubre el Pulse Watch Series 10, con un diseño más fino,
-            una pantalla Retina siempre activa y funciones avanzadas para controlar tu actividad física y tu salud.</p>
+            <p className="text-3xl font-bold text-slate-900">299,00 €</p>
+            <p className="text-slate-600 leading-relaxed">Descubre el Pulse Watch Pro, con un diseño más fino,
+            una pantalla AMOLED siempre activa y funciones avanzadas para controlar tu actividad física y tu salud.</p>
             {/* Selector de tamaño */}
             <div>
                 <h3 className="font-semibold text-slate-800 mb-3">Tamaño</h3>

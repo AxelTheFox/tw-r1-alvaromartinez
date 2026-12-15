@@ -1,6 +1,6 @@
 function Specs() {
     const specifications = [
-        { name: 'Modelo', value: 'Pulse Watch Series 10' },
+        { name: 'Modelo', value: 'Pulse Watch Pro' },
         { name: 'Tamaños', value: '42 mm y 46 mm' },
         { name: 'Pantalla', value: 'AMOLED de alta resolución' },
         { name: 'Procesador', value: 'Snapdragon Wear Elite' },
