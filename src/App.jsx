@@ -1,5 +1,6 @@
 import Header from './components/Header'
 import Gallery from './components/Gallery'
+import ProductInfo from './components/ProductInfo'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
           <p className="text-slate-500 mb-8">Tecnología, diseño y salud en tu muñeca.</p>
           <div className="max-w-2xl">
             <Gallery />
+            <ProductInfo />
           </div>
         </div>
       </main>
