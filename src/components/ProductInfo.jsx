@@ -23,13 +23,13 @@ function ProductInfo() {
                 <h3 className="font-semibold text-slate-800 mb-3">Tamaño</h3>
                 <div className="flex gap-3">
                     {sizes.map((size) => (
-                        <button type="button" className={`px-5 py-2 rounded-lg border transition hover:border-blue-500 focus:ring-2 focus:ring-blue-500 ${
-                                selectedSize === size
-                                    ? 'bg-blue-600 text-white border-blue-600'
-                                    : 'bg-white text-slate-700 border-slate-300'
-                            }`}
-                            aria-pressed={selectedSize === size}
-                        >{size}</button>
+                        <button type="button" key={size} onClick={() => setSelectedSize(size)}
+                        className={`px-5 py-2 rounded-lg border transition hover:border-blue-500 focus:ring-2 focus:ring-blue-500 ${
+                            selectedSize === size
+                                ? 'bg-blue-600 text-white border-blue-600'
+                                : 'bg-white text-slate-700 border-slate-300'
+                        }`}
+                        aria-pressed={selectedSize === size}>{size}</button>
                     ))}
                 </div>
             </div>
