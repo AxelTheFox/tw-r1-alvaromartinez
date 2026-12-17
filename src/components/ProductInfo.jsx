@@ -23,8 +23,7 @@ function ProductInfo() {
                 <h3 className="font-semibold text-slate-800 mb-3">Tamaño</h3>
                 <div className="flex gap-3">
                     {sizes.map((size) => (
-                        <button key={size} onClick={() => setSelectedSize(size)}
-                            className={`px-5 py-2 rounded-lg border transition hover:border-blue-500 focus:ring-2 focus:ring-blue-500 ${
+                        <button type="button" className={`px-5 py-2 rounded-lg border transition hover:border-blue-500 focus:ring-2 focus:ring-blue-500 ${
                                 selectedSize === size
                                     ? 'bg-blue-600 text-white border-blue-600'
                                     : 'bg-white text-slate-700 border-slate-300'
@@ -35,7 +34,8 @@ function ProductInfo() {
                 </div>
             </div>
 
-            <button className="bg-blue-600 text-white font-semibold py-3 rounded-xl hover:bg-blue-700 focus:ring-2 focus:ring-blue-400 transition">Añadir al carrito</button>
+            <button type="button"
+            className="bg-blue-600 text-white font-semibold py-3 rounded-xl hover:bg-blue-700 focus:ring-2 focus:ring-blue-400 transition">Añadir al carrito</button>
             <p className="text-sm text-slate-500">Envío gratuito · Devoluciones disponibles</p>
         </section>
     )
